@@ -6,13 +6,13 @@ Cyber Security Engineer
 - White-box Web application pentesting
 
 ## Skill
-I don't understand anything. But I kind of understand is ... 
+I don't understand anything. But I do understand a little is... 
 - Software Engineering
   - Backend development
     - Golang
 
 - Cyber Security
-  - web
+  - web ( OSWE holder )
   - pentest (privilege escalation)
     - AD
     - Windows
