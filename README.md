@@ -1,23 +1,11 @@
 # k1rnt
-I love vulnerability.
+Try Harder
 
 ## Job
-Cyber Security Engineer
-- White-box Web application pentesting
-
-## Skill
-I don't understand anything. But I do understand a little is... 
-- Software Engineering
-  - Backend development
-    - Golang
-
-- Cyber Security
-  - web ( OSWE holder )
-  - pentest (privilege escalation)
-    - AD
-    - Windows
-    - Linux
+Security Engineer
+- Red Team
+- Penetration testing
 
 ## contact
-- [linkedin](https://www.linkedin.com/in/tktktktktk/)
+- [linkedin](https://www.linkedin.com/in/k1rnt/)
 - [x](https://x.com/k1rnt)
